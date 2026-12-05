@@ -1,0 +1,131 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="BuildDetailsControl_FILTERING.cs" />
+    <Compile Remove="BuildDetailsForm.cs" />
+    <Compile Remove="BuildDetailsForm.Designer.cs" />
+    <Compile Remove="DownloadForm.cs" />
+    <Compile Remove="DownloadForm.Designer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Remove="BuildDetailsForm.resx" />
+    <EmbeddedResource Remove="DownloadForm.resx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="UnattendGenerator\resource\AppLocker.xsd" />
+    <None Remove="UnattendGenerator\resource\autounattend.xml" />
+    <None Remove="UnattendGenerator\resource\autounattend.xsd" />
+    <None Remove="UnattendGenerator\resource\Bloatware.json" />
+    <None Remove="UnattendGenerator\resource\Component.json" />
+    <None Remove="UnattendGenerator\resource\DesktopIcon.json" />
+    <None Remove="UnattendGenerator\resource\DisableDefender.vbs" />
+    <None Remove="UnattendGenerator\resource\ExtractScripts.ps1" />
+    <None Remove="UnattendGenerator\resource\GeoId.json" />
+    <None Remove="UnattendGenerator\resource\ImageLanguage.json" />
+    <None Remove="UnattendGenerator\resource\KeyboardIdentifier.json" />
+    <None Remove="UnattendGenerator\resource\known-writeable-folders.txt" />
+    <None Remove="UnattendGenerator\resource\MakeEdgeUninstallable.ps1" />
+    <None Remove="UnattendGenerator\resource\MoveActiveHours.xml" />
+    <None Remove="UnattendGenerator\resource\ParallelsTools.ps1" />
+    <None Remove="UnattendGenerator\resource\PauseWindowsUpdate.xml" />
+    <None Remove="UnattendGenerator\resource\RemoveBloatware.ps1" />
+    <None Remove="UnattendGenerator\resource\RestartExplorer.ps1" />
+    <None Remove="UnattendGenerator\resource\SetColorTheme.ps1" />
+    <None Remove="UnattendGenerator\resource\SetComputerName.ps1" />
+    <None Remove="UnattendGenerator\resource\SetStartPins.ps1" />
+    <None Remove="UnattendGenerator\resource\SetWallpaper.ps1" />
+    <None Remove="UnattendGenerator\resource\ShowAllTrayIcons.ps1" />
+    <None Remove="UnattendGenerator\resource\ShowAllTrayIcons.xml" />
+    <None Remove="UnattendGenerator\resource\StartFolder.json" />
+    <None Remove="UnattendGenerator\resource\TaskbarLayout.xsd" />
+    <None Remove="UnattendGenerator\resource\TimeOffset.json" />
+    <None Remove="UnattendGenerator\resource\TurnOffSystemSounds.ps1" />
+    <None Remove="UnattendGenerator\resource\UnlockStartLayout.vbs" />
+    <None Remove="UnattendGenerator\resource\UnlockStartLayout.xml" />
+    <None Remove="UnattendGenerator\resource\UserLocale.json" />
+    <None Remove="UnattendGenerator\resource\VBoxGuestAdditions.ps1" />
+    <None Remove="UnattendGenerator\resource\VirtIoGuestTools.ps1" />
+    <None Remove="UnattendGenerator\resource\VMwareTools.ps1" />
+    <None Remove="UnattendGenerator\resource\WindowsEdition.json" />
+    <None Remove="UnattendGenerator\resource\WLANProfile.xml" />
+    <None Remove="UnattendGenerator\resource\WLAN_profile_v1.xsd" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="app.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="UnattendGenerator\resource\AppLocker.xsd" />
+    <EmbeddedResource Include="UnattendGenerator\resource\autounattend.xml" />
+    <EmbeddedResource Include="UnattendGenerator\resource\autounattend.xsd" />
+    <EmbeddedResource Include="UnattendGenerator\resource\Bloatware.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\Component.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\DesktopIcon.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\DisableDefender.vbs" />
+    <EmbeddedResource Include="UnattendGenerator\resource\ExtractScripts.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\GeoId.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\ImageLanguage.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\KeyboardIdentifier.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\known-writeable-folders.txt" />
+    <EmbeddedResource Include="UnattendGenerator\resource\MakeEdgeUninstallable.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\MoveActiveHours.xml" />
+    <EmbeddedResource Include="UnattendGenerator\resource\ParallelsTools.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\PauseWindowsUpdate.xml" />
+    <EmbeddedResource Include="UnattendGenerator\resource\RemoveBloatware.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\RestartExplorer.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\SetColorTheme.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\SetComputerName.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\SetStartPins.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\SetWallpaper.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\ShowAllTrayIcons.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\ShowAllTrayIcons.xml" />
+    <EmbeddedResource Include="UnattendGenerator\resource\StartFolder.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\TaskbarLayout.xsd" />
+    <EmbeddedResource Include="UnattendGenerator\resource\TimeOffset.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\TurnOffSystemSounds.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\UnlockStartLayout.vbs" />
+    <EmbeddedResource Include="UnattendGenerator\resource\UnlockStartLayout.xml" />
+    <EmbeddedResource Include="UnattendGenerator\resource\UserLocale.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\VBoxGuestAdditions.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\VirtIoGuestTools.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\VMwareTools.ps1" />
+    <EmbeddedResource Include="UnattendGenerator\resource\WindowsEdition.json" />
+    <EmbeddedResource Include="UnattendGenerator\resource\WLANProfile.xml" />
+    <EmbeddedResource Include="UnattendGenerator\resource\WLAN_profile_v1.xsd" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HtmlAgilityPack" Version="1.12.4" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="SharpCompress" Version="0.47.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
