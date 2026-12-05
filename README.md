@@ -1,6 +1,10 @@
-# UUPBuilder
-
-A Windows Forms desktop GUI for browsing UUP Dump builds, downloading Windows UUP (Unified Update Platform) payloads, customizing Store apps, drivers, and unattended installations (`autounattend.xml`), and compiling bootable Windows ISOs using `uup-converter-wimlib`.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/codeon314/UUPBuilder/main/UUPBuilder/logo.svg" alt="UUPBuilder Logo" width="128" height="128" />
+  <h1>UUPBuilder</h1>
+  <p>
+    A Windows Forms desktop GUI for browsing UUP Dump builds, downloading Windows UUP (Unified Update Platform) payloads, customizing Store apps, drivers, and unattended installations (<code>autounattend.xml</code>), and compiling bootable Windows ISOs using <code>uup-converter-wimlib</code>.
+  </p>
+</div>
 
 ---
 
@@ -67,7 +71,7 @@ Powered by the integrated **Schneegans Unattend** engine, UUPBuilder includes an
 
 1. Clone the repository:
 
-       git clone https://github.com/<your-username>/UUPBuilder.git
+       git clone https://github.com/codeon314/UUPBuilder.git
 
 2. Open the solution (`UUPBuilder.sln` / `.slnx`) in **Visual Studio 2026**.
 3. Ensure the **.NET 10 SDK** is selected and let NuGet restore all dependencies.
